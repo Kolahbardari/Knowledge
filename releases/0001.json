@@ -1,0 +1,141 @@
+{
+  "schema_version": 1,
+  "sequence": 1,
+  "published_at": "2026-12-18T00:00:00Z",
+  "policy": "prevention-only-v1",
+  "records": [
+    {
+      "id": "phishing-message",
+      "version": 1,
+      "type": "pattern",
+      "title": "پیامک و ایمیل مشکوک",
+      "summary": "درخواست ناگهانی اطلاعات مالی یا ورود به حساب را بدون بررسی مستقل نپذیرید.",
+      "actions": [
+        "روی پیوند یا پیوست پیام ناشناس کلیک نکنید.",
+        "از نشانی یا برنامه‌ای که قبلاً می‌شناسید وارد حساب شوید.",
+        "درخواست مشکوک را از مسیر مستقل سازمان بررسی کنید."
+      ],
+      "citations": [
+        {
+          "url": "https://consumer.ftc.gov/articles/how-recognize-avoid-phishing-scams",
+          "publisher": "FTC",
+          "retrieved_at": "2026-12-18T00:00:00Z",
+          "locator": "What To Do if You Suspect a Phishing Attack"
+        },
+        {
+          "url": "https://consumer.ftc.gov/articles/how-avoid-scam",
+          "publisher": "FTC",
+          "retrieved_at": "2026-12-18T00:00:00Z",
+          "locator": "How To Avoid a Scam"
+        }
+      ],
+      "status": "approved",
+      "risk": "prevention",
+      "locale": "fa-IR"
+    },
+    {
+      "id": "pressure",
+      "version": 1,
+      "type": "education",
+      "title": "فشار برای تصمیم فوری",
+      "summary": "اگر کسی برای پرداخت یا ارائه اطلاعات شخصی شما را تحت فشار می‌گذارد، مکث کنید.",
+      "actions": [
+        "پاسخ فوری ندهید.",
+        "با فرد مورد اعتماد مشورت کنید.",
+        "هویت درخواست‌کننده را مستقل بررسی کنید."
+      ],
+      "citations": [
+        {
+          "url": "https://consumer.ftc.gov/articles/how-avoid-scam",
+          "publisher": "FTC",
+          "retrieved_at": "2026-12-18T00:00:00Z",
+          "locator": "How To Avoid a Scam"
+        }
+      ],
+      "status": "approved",
+      "risk": "prevention",
+      "locale": "fa-IR"
+    },
+    {
+      "id": "unexpected-call",
+      "version": 1,
+      "type": "alert",
+      "title": "تماس ناخواسته درباره امنیت حساب",
+      "summary": "ادعای وجود مشکل در حساب بانکی را از مسیر رسمی بانک بررسی کنید؛ تماس ورودی به تنهایی سند معتبر نیست.",
+      "actions": [
+        "تماس را خاتمه دهید.",
+        "از شماره پشت کارت یا برنامه رسمی بانک کمک بگیرید.",
+        "رمز و کد تأیید را در اختیار تماس‌گیرنده نگذارید."
+      ],
+      "citations": [
+        {
+          "url": "https://consumer.ftc.gov/consumer-alerts/2026/01/how-handle-unexpected-calls-claim-your-money-risk",
+          "publisher": "FTC",
+          "retrieved_at": "2026-12-18T00:00:00Z",
+          "locator": "Verify the story by contacting the company or bank yourself"
+        }
+      ],
+      "status": "approved",
+      "risk": "prevention",
+      "locale": "fa-IR"
+    },
+    {
+      "id": "paid-scam",
+      "version": 1,
+      "type": "guidance",
+      "title": "اگر پول پرداخت کرده‌اید",
+      "summary": "برای بررسی امکان توقف یا بازگشت تراکنش سریع اقدام کنید؛ بازگشت وجه تضمین‌شده نیست.",
+      "actions": [
+        "با بانک یا ارائه‌دهنده پرداخت از مسیر رسمی تماس بگیرید.",
+        "رسیدها و پیام‌های مربوط به پرداخت را برای خود نگه دارید.",
+        "اطلاعات محرمانه را در سایت‌های ناشناس بارگذاری نکنید."
+      ],
+      "citations": [
+        {
+          "url": "https://consumer.ftc.gov/articles/what-do-if-you-were-scammed",
+          "publisher": "FTC",
+          "retrieved_at": "2026-12-18T00:00:00Z",
+          "locator": "How To Get Your Money Back if You Paid a Scammer"
+        },
+        {
+          "url": "https://consumer.ftc.gov/articles/how-recognize-avoid-phishing-scams",
+          "publisher": "FTC",
+          "retrieved_at": "2026-12-18T00:00:00Z",
+          "locator": "What To Do if You Suspect a Phishing Attack"
+        }
+      ],
+      "status": "approved",
+      "risk": "prevention",
+      "locale": "fa-IR"
+    },
+    {
+      "id": "account-protection",
+      "version": 1,
+      "type": "education",
+      "title": "محافظت از حساب‌ها",
+      "summary": "فعال‌سازی تأیید چندمرحله‌ای و بررسی مستقل پیام‌های ورود، به کاهش خطر سوءاستفاده کمک می‌کند.",
+      "actions": [
+        "تأیید چندمرحله‌ای را فعال کنید.",
+        "برای تغییر تنظیمات مستقیماً از برنامه رسمی استفاده کنید.",
+        "کدهای تأیید را محرمانه نگه دارید."
+      ],
+      "citations": [
+        {
+          "url": "https://consumer.ftc.gov/articles/how-recognize-avoid-phishing-scams",
+          "publisher": "FTC",
+          "retrieved_at": "2026-12-18T00:00:00Z",
+          "locator": "What To Do if You Suspect a Phishing Attack"
+        },
+        {
+          "url": "https://consumer.ftc.gov/consumer-alerts/2026/01/how-handle-unexpected-calls-claim-your-money-risk",
+          "publisher": "FTC",
+          "retrieved_at": "2026-12-18T00:00:00Z",
+          "locator": "Verify the story by contacting the company or bank yourself"
+        }
+      ],
+      "status": "approved",
+      "risk": "prevention",
+      "locale": "fa-IR"
+    }
+  ]
+}
