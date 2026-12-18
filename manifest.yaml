@@ -1,0 +1,8 @@
+schema_version: 1
+namespace: kolahbardari
+visibility: public
+status: initialized
+publication_policy: deny_by_default
+citation_required: true
+private_data_allowed: false
+collections: [taxonomy, sources, patterns, alerts, news, education, guidance, authorities]
