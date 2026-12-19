@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "sequence": 3,
-  "published_at": "2026-12-19T15:00:00Z",
+  "sequence": 4,
+  "published_at": "2026-12-19T20:55:23Z",
   "policy": "prevention-only-v1",
   "records": [
     {
@@ -751,6 +751,501 @@
           "publisher": "تسنیم، به نقل از پلیس فتا",
           "retrieved_at": "2026-12-19T15:00:00Z",
           "locator": "هشدار رئیس پلیس فتا زنجان درباره واریز سود سهام عدالت"
+        }
+      ],
+      "status": "approved",
+      "risk": "prevention",
+      "locale": "fa-IR"
+    },
+    {
+      "id": "iran-fake-receipt",
+      "version": 1,
+      "type": "alert",
+      "title": "هشدار ایران: رسید بانکی جعلی",
+      "summary": "به گزارش تسنیم از پلیس فتا، تصویر رسید پرداخت ممکن است ساختگی باشد و به اشتباه باعث تحویل کالا شود.",
+      "actions": [
+        "ورود وجه را از حساب یا برنامه رسمی بانک خود بررسی کنید.",
+        "تا تأیید تراکنش، کالا را تحویل ندهید.",
+        "مدارک معامله را به صورت خصوصی نگه دارید."
+      ],
+      "citations": [
+        {
+          "url": "https://www.tasnimnews.ir/fa/news/1405/04/29/3651862/رسیدسازهای-جعلی-شگرد-جدید-کلاهبرداران",
+          "publisher": "تسنیم، به نقل از پلیس فتا",
+          "retrieved_at": "2026-12-19T20:55:23Z",
+          "locator": "هشدار درباره رسیدسازهای جعلی"
+        }
+      ],
+      "status": "approved",
+      "risk": "prevention",
+      "locale": "fa-IR"
+    },
+    {
+      "id": "iran-account-rental",
+      "version": 1,
+      "type": "pattern",
+      "title": "اجاره حساب بانکی و انتقال پول برای دیگران",
+      "summary": "درخواست استفاده از حساب یا هویت شما در برابر دستمزد می‌تواند نشانه سوءاستفاده مالی باشد. این خطر در هشدار منتشرشده از مسئول قضایی فارس نیز مطرح شده است.",
+      "actions": [
+        "حساب، کارت، رمز و هویت خود را در اختیار دیگران قرار ندهید.",
+        "برای شخص ناشناس وجه جابه‌جا نکنید.",
+        "اگر حساب شما مورد سوءاستفاده قرار گرفته، با بانک و مرجع رسمی تماس بگیرید."
+      ],
+      "citations": [
+        {
+          "url": "https://www.tasnimnews.ir/fa/news/1405/05/19/3667406/افزایش-کلاهبرداری-سایبری-در-فارس-هشدار-درباره-اجاره-حساب-بانکی/amp",
+          "publisher": "تسنیم، به نقل از مسئول قضایی",
+          "retrieved_at": "2026-12-19T20:55:23Z",
+          "locator": "هشدار درباره اجاره حساب بانکی"
+        },
+        {
+          "url": "https://consumer.ftc.gov/consumer-alerts/2021/12/avoiding-money-mule-scam",
+          "publisher": "FTC",
+          "retrieved_at": "2026-12-19T20:55:23Z",
+          "locator": "Avoiding a Money Mule Scam"
+        }
+      ],
+      "status": "approved",
+      "risk": "prevention",
+      "locale": "fa-IR"
+    },
+    {
+      "id": "iran-bank-update",
+      "version": 1,
+      "type": "alert",
+      "title": "هشدار ایران: پیام جعلی به‌روزرسانی همراه‌بانک",
+      "summary": "رسانه آی‌تی‌رسان به نقل از پلیس فتا درباره پیام‌های جعلی با بهانه به‌روزرسانی یا رفع اختلال خدمات بانکی هشدار داده است.",
+      "actions": [
+        "به پیوند پیام ناشناس اعتماد نکنید.",
+        "برنامه بانک را تنها از مسیر رسمی خود بانک دریافت کنید.",
+        "اگر اطلاعات حساس داده‌اید، از شماره رسمی با بانک تماس بگیرید."
+      ],
+      "citations": [
+        {
+          "url": "https://itresan.com/491571/fata-police-warning-fake-bank-update-messages/",
+          "publisher": "آی‌تی‌رسان، به نقل از پلیس فتا",
+          "retrieved_at": "2026-12-19T20:55:23Z",
+          "locator": "هشدار پیام‌های جعلی به‌روزرسانی بانکی"
+        }
+      ],
+      "status": "approved",
+      "risk": "prevention",
+      "locale": "fa-IR"
+    },
+    {
+      "id": "iran-fake-fata-endorsement",
+      "version": 1,
+      "type": "alert",
+      "title": "هشدار ایران: جعل نشان و تأییدیه پلیس فتا",
+      "summary": "گزارش صبح ساحل به نقل از پلیس درباره سوءاستفاده از نام و نشان پلیس فتا برای جلب اعتماد هشدار می‌دهد. وجود لوگو یا تصویر تأییدیه به تنهایی اعتبار طرف مقابل را اثبات نمی‌کند.",
+      "actions": [
+        "ادعای مجوز یا تأییدیه را از مرجع صادرکننده مستقلاً بررسی کنید.",
+        "به تصویر نشان یا مهر ارسالی بسنده نکنید.",
+        "اگر درخواست پرداخت فوری شد، ابتدا بررسی مستقل انجام دهید."
+      ],
+      "citations": [
+        {
+          "url": "https://sobhesahelnews.ir/news/167551/هشدار-درباره-ترفند-تازه-کلاهبرداران-با-جعل-نام-نشان",
+          "publisher": "صبح ساحل، به نقل از پلیس",
+          "retrieved_at": "2026-12-19T20:55:23Z",
+          "locator": "گزارش هشدار جعل نام و نشان"
+        }
+      ],
+      "status": "approved",
+      "risk": "prevention",
+      "locale": "fa-IR"
+    },
+    {
+      "id": "fake-check",
+      "version": 1,
+      "type": "pattern",
+      "title": "چک جعلی و اعتبار ظاهری پرداخت",
+      "summary": "در نمونه‌های گزارش‌شده در آمریکا، ظاهر شدن مبلغ در حساب همیشه به معنای قطعی شدن اعتبار چک نیست. این اصل آموزشی را با مقررات و خدمات بانک خود تطبیق دهید.",
+      "actions": [
+        "وضعیت قطعی وصول را از بانک خود بپرسید.",
+        "برای فرد ناشناس از محل چک وجه ارسال نکنید.",
+        "قبل از تحویل کالا یا بازپرداخت، اعتبار پرداخت را مستقلاً بررسی کنید."
+      ],
+      "citations": [
+        {
+          "url": "https://consumer.ftc.gov/articles/how-spot-avoid-and-report-fake-check-scams",
+          "publisher": "FTC",
+          "retrieved_at": "2026-12-19T20:55:23Z",
+          "locator": "How to spot fake checks"
+        }
+      ],
+      "status": "approved",
+      "risk": "prevention",
+      "locale": "fa-IR"
+    },
+    {
+      "id": "debt-relief",
+      "version": 1,
+      "type": "pattern",
+      "title": "وعده حذف بدهی با پرداخت اولیه",
+      "summary": "پیشنهاد تضمینی کاهش یا حذف بدهی در مقابل هزینه اولیه می‌تواند سوءاستفاده از فشار مالی باشد. راهنمای FTC نمونه‌های ایالات متحده را بررسی می‌کند.",
+      "actions": [
+        "با طلبکار یا بانک از مسیر رسمی مذاکره کنید.",
+        "قبل از پرداخت، هویت و مجوز ارائه‌دهنده خدمت را بررسی کنید.",
+        "پیشنهادهای تضمینی غیرقابل بررسی را نپذیرید."
+      ],
+      "citations": [
+        {
+          "url": "https://consumer.ftc.gov/consumer-alerts/2026/03/looking-debt-relief-heres-how-avoid-scam",
+          "publisher": "FTC",
+          "retrieved_at": "2026-12-19T20:55:23Z",
+          "locator": "Debt relief warning"
+        }
+      ],
+      "status": "approved",
+      "risk": "prevention",
+      "locale": "fa-IR"
+    },
+    {
+      "id": "mortgage-relief",
+      "version": 1,
+      "type": "pattern",
+      "title": "وعده نجات ملک یا تسهیلات مسکن",
+      "summary": "پیشنهاد کمک فوری برای جلوگیری از مشکلات بازپرداخت مسکن می‌تواند بهانه دریافت هزینه یا اطلاعات حساس باشد. این الگو از هشدارهای آمریکا اقتباس شده است و راهنمای حقوقی ایران نیست.",
+      "actions": [
+        "مستقیماً با مؤسسه اعطاکننده تسهیلات صحبت کنید.",
+        "پیش از امضای سند یا وکالت‌نامه مشورت مستقل بگیرید.",
+        "هزینه و تعهدات را کتبی بررسی کنید."
+      ],
+      "citations": [
+        {
+          "url": "https://consumer.ftc.gov/consumer-alerts/2026/04/could-mortgage-relief-offer-be-scam",
+          "publisher": "FTC",
+          "retrieved_at": "2026-12-19T20:55:23Z",
+          "locator": "Mortgage relief offers"
+        }
+      ],
+      "status": "approved",
+      "risk": "prevention",
+      "locale": "fa-IR"
+    },
+    {
+      "id": "tax-refund",
+      "version": 1,
+      "type": "pattern",
+      "title": "پیام جعلی استرداد مالیات",
+      "summary": "پیام ناخواسته درباره بازپرداخت مالیات می‌تواند برای سرقت اطلاعات حساب استفاده شود. منبع این نمونه هشدار مالیاتی آمریکا است؛ رویه رسمی کشورها متفاوت است.",
+      "actions": [
+        "از پیوند پیام برای ورود به حساب مالیاتی استفاده نکنید.",
+        "وضعیت را مستقیم از سامانه رسمی مرجع مالیاتی بررسی کنید.",
+        "کد ورود و اطلاعات کارت را برای فرستنده نفرستید."
+      ],
+      "citations": [
+        {
+          "url": "https://consumer.ftc.gov/consumer-alerts/2026/01/text-or-email-about-your-tax-refund-scam",
+          "publisher": "FTC",
+          "retrieved_at": "2026-12-19T20:55:23Z",
+          "locator": "Tax refund text or email"
+        }
+      ],
+      "status": "approved",
+      "risk": "prevention",
+      "locale": "fa-IR"
+    },
+    {
+      "id": "vacation-club",
+      "version": 1,
+      "type": "pattern",
+      "title": "عضویت و فروش مجدد سهم اقامتگاه تفریحی",
+      "summary": "وعده فروش آسان سهم اقامتگاه در ازای هزینه پیشاپیش می‌تواند خطرناک باشد. FTC درباره نمونه‌های قراردادهای اقامتی و فروش مجدد آنها راهنما دارد.",
+      "actions": [
+        "مالکیت و اختیار فروش طرف مقابل را بررسی کنید.",
+        "شرایط هزینه، خروج و بازپرداخت را پیش از امضا بخوانید.",
+        "به خریدار ناشناسی که هزینه پیشاپیش می‌خواهد پول ندهید."
+      ],
+      "citations": [
+        {
+          "url": "https://consumer.ftc.gov/articles/timeshares-vacation-clubs-and-related-scams",
+          "publisher": "FTC",
+          "retrieved_at": "2026-12-19T20:55:23Z",
+          "locator": "Timeshare and vacation club scams"
+        }
+      ],
+      "status": "approved",
+      "risk": "prevention",
+      "locale": "fa-IR"
+    },
+    {
+      "id": "mobile-payment",
+      "version": 1,
+      "type": "education",
+      "title": "پرداخت با برنامه انتقال وجه",
+      "summary": "پرداخت سریع به گیرنده اشتباه یا فردی که هویت خود را جعل کرده ممکن است دشوارتر از انتظار قابل برگشت باشد.",
+      "actions": [
+        "نام و شماره گیرنده را مستقل بررسی کنید.",
+        "درخواست انتقال وجه ناگهانی را از تماس شناخته‌شده تأیید کنید.",
+        "امنیت حساب پرداخت را فعال کنید."
+      ],
+      "citations": [
+        {
+          "url": "https://consumer.ftc.gov/articles/mobile-payment-apps-how-avoid-scam-when-you-use-one",
+          "publisher": "FTC",
+          "retrieved_at": "2026-12-19T20:55:23Z",
+          "locator": "Mobile payment app safety"
+        }
+      ],
+      "status": "approved",
+      "risk": "prevention",
+      "locale": "fa-IR"
+    },
+    {
+      "id": "car-warranty",
+      "version": 1,
+      "type": "pattern",
+      "title": "تماس جعلی تمدید ضمانت خودرو",
+      "summary": "تماس ناخواسته درباره پایان فوری ضمانت یا خدمات خودرو می‌تواند برای دریافت پول یا اطلاعات شخصی باشد؛ نمونه منبع مربوط به آمریکا است.",
+      "actions": [
+        "شرایط فعلی ضمانت را از اسناد خود بررسی کنید.",
+        "با نمایندگی یا ارائه‌دهنده شناخته‌شده تماس بگیرید.",
+        "به تماس ناخواسته اطلاعات مالی ندهید."
+      ],
+      "citations": [
+        {
+          "url": "https://consumer.ftc.gov/articles/auto-warranties-and-auto-service-contracts",
+          "publisher": "FTC",
+          "retrieved_at": "2026-12-19T20:55:23Z",
+          "locator": "Auto warranty calls"
+        }
+      ],
+      "status": "approved",
+      "risk": "prevention",
+      "locale": "fa-IR"
+    },
+    {
+      "id": "safe-account",
+      "version": 1,
+      "type": "pattern",
+      "title": "درخواست انتقال پول به حساب امن",
+      "summary": "شخصی که خود را مسئول بانک یا نهاد دولتی معرفی می‌کند ممکن است از نگرانی شما سوءاستفاده کند و انتقال وجه را ضروری جلوه دهد.",
+      "actions": [
+        "تماس ناخواسته را پایان دهید.",
+        "از شماره مستقل بانک درباره هشدار سؤال کنید.",
+        "برای محافظت از دارایی، وجه را به حساب معرفی‌شده توسط تماس‌گیرنده منتقل نکنید."
+      ],
+      "citations": [
+        {
+          "url": "https://consumer.ftc.gov/features/how-avoid-imposter-scams",
+          "publisher": "FTC",
+          "retrieved_at": "2026-12-19T20:55:23Z",
+          "locator": "Imposter scam prevention"
+        }
+      ],
+      "status": "approved",
+      "risk": "prevention",
+      "locale": "fa-IR"
+    },
+    {
+      "id": "malicious-app",
+      "version": 1,
+      "type": "guidance",
+      "title": "پس از نصب برنامه مشکوک چه کنیم؟",
+      "summary": "برنامه ناشناس ممکن است امنیت داده‌ها و حساب‌های شما را به خطر اندازد. این راهنمای عمومی جایگزین بررسی تخصصی دستگاه نیست.",
+      "actions": [
+        "از دستگاه سالم دیگری با بانک یا ارائه‌دهنده حساب تماس بگیرید.",
+        "به‌روزرسانی و بررسی امنیتی دستگاه را از مسیر مطمئن انجام دهید.",
+        "در صورت بی‌اعتمادی به سلامت دستگاه، از متخصص معتبر کمک بگیرید."
+      ],
+      "citations": [
+        {
+          "url": "https://consumer.ftc.gov/articles/malware-how-protect-against-detect-and-remove-it",
+          "publisher": "FTC",
+          "retrieved_at": "2026-12-19T20:55:23Z",
+          "locator": "Detect and remove malware"
+        }
+      ],
+      "status": "approved",
+      "risk": "prevention",
+      "locale": "fa-IR"
+    },
+    {
+      "id": "fake-renewal",
+      "version": 1,
+      "type": "pattern",
+      "title": "صورتحساب جعلی تمدید اشتراک",
+      "summary": "پیام تمدید سرویس یا پرداخت نامنتظره ممکن است گیرنده را برای لغو تراکنش به تماس یا ارائه اطلاعات حساس سوق دهد.",
+      "actions": [
+        "وضعیت اشتراک را در حساب رسمی خود مشاهده کنید.",
+        "با شماره داخل پیام تماس نگیرید.",
+        "اگر برداشت واقعی مشاهده کردید، از مسیر رسمی با بانک تماس بگیرید."
+      ],
+      "citations": [
+        {
+          "url": "https://consumer.ftc.gov/consumer-alerts/2022/10/how-recognize-fake-geek-squad-renewal-scam?trk=public_post_comment-text",
+          "publisher": "FTC",
+          "retrieved_at": "2026-12-19T20:55:23Z",
+          "locator": "Fake renewal scam"
+        }
+      ],
+      "status": "approved",
+      "risk": "prevention",
+      "locale": "fa-IR"
+    },
+    {
+      "id": "event-invitation",
+      "version": 1,
+      "type": "pattern",
+      "title": "دعوت‌نامه جعلی و درخواست رمز ایمیل",
+      "summary": "درخواست ورود با رمز ایمیل برای مشاهده دعوت‌نامه غیرمنتظره می‌تواند تلاشی برای دسترسی به حساب باشد.",
+      "actions": [
+        "با برگزارکننده از مسیر شناخته‌شده تماس بگیرید.",
+        "رمز ایمیل را در صفحه ناشناس ثبت نکنید.",
+        "اگر رمز را افشا کرده‌اید، امنیت حساب را از مسیر رسمی بازیابی کنید."
+      ],
+      "citations": [
+        {
+          "url": "https://consumer.ftc.gov/consumer-alerts/2026/05/asked-enter-your-email-address-and-password-open-party-invite-thats-scam",
+          "publisher": "FTC",
+          "retrieved_at": "2026-12-19T20:55:23Z",
+          "locator": "Party invite phishing"
+        }
+      ],
+      "status": "approved",
+      "risk": "prevention",
+      "locale": "fa-IR"
+    },
+    {
+      "id": "travel-booking",
+      "version": 1,
+      "type": "pattern",
+      "title": "سایت جعلی رزرو سفر",
+      "summary": "وب‌سایت یا تبلیغ سفر که خود را نماینده شرکت هواپیمایی یا اقامتگاه معرفی می‌کند ممکن است معتبر نباشد.",
+      "actions": [
+        "نشانی وب‌سایت و هویت فروشنده را مستقل بررسی کنید.",
+        "رزرو را از هتل یا شرکت حمل‌ونقل تأیید کنید.",
+        "برای جایزه سفر یا هزینه نامشخص عجله نکنید."
+      ],
+      "citations": [
+        {
+          "url": "https://consumer.ftc.gov/consumer-alerts/2025/06/how-avoid-travel-website-scams",
+          "publisher": "FTC",
+          "retrieved_at": "2026-12-19T20:55:23Z",
+          "locator": "Travel website scam prevention"
+        }
+      ],
+      "status": "approved",
+      "risk": "prevention",
+      "locale": "fa-IR"
+    },
+    {
+      "id": "fake-reviews",
+      "version": 1,
+      "type": "education",
+      "title": "نظرات ساختگی فروشگاه‌ها",
+      "summary": "تعداد زیاد نظرات مثبت یا رتبه بالا به‌تنهایی اصالت کالا یا فروشنده را ثابت نمی‌کند.",
+      "actions": [
+        "نظرات را در چند منبع مستقل مقایسه کنید.",
+        "هویت فروشنده و شرایط بازگشت کالا را بررسی کنید.",
+        "به بررسی‌هایی که صرفاً تبلیغی به نظر می‌رسند اتکا نکنید."
+      ],
+      "citations": [
+        {
+          "url": "https://consumer.ftc.gov/consumer-alerts/2022/09/should-we-trust-online-reviews",
+          "publisher": "FTC",
+          "retrieved_at": "2026-12-19T20:55:23Z",
+          "locator": "Assessing online reviews"
+        },
+        {
+          "url": "https://consumer.ftc.gov/articles/online-shopping",
+          "publisher": "FTC",
+          "retrieved_at": "2026-12-19T20:55:23Z",
+          "locator": "Online shopping safety"
+        }
+      ],
+      "status": "approved",
+      "risk": "prevention",
+      "locale": "fa-IR"
+    },
+    {
+      "id": "mystery-shopping",
+      "version": 1,
+      "type": "pattern",
+      "title": "ارزیابی فروشگاه با وعده درآمد و هزینه ورودی",
+      "summary": "پیشنهاد درآمد برای ارزیابی خرید که با هزینه ورود یا درخواست ارسال پول همراه باشد ممکن است جعلی باشد.",
+      "actions": [
+        "برای استخدام یا دریافت مأموریت مشکوک پول نپردازید.",
+        "هویت کارفرما و قرارداد را جداگانه بررسی کنید.",
+        "چک یا وجهی را که بابت انجام مأموریت فرستاده شده به دیگری منتقل نکنید."
+      ],
+      "citations": [
+        {
+          "url": "https://consumer.ftc.gov/articles/mystery-shopping-scams",
+          "publisher": "FTC",
+          "retrieved_at": "2026-12-19T20:55:23Z",
+          "locator": "Mystery shopping scams"
+        }
+      ],
+      "status": "approved",
+      "risk": "prevention",
+      "locale": "fa-IR"
+    },
+    {
+      "id": "identity-exposure",
+      "version": 1,
+      "type": "guidance",
+      "title": "پس از افشای اطلاعات هویتی",
+      "summary": "اگر اطلاعات هویتی یا ورود به حساب شما در اختیار فرد مشکوک قرار گرفته است، بررسی زودهنگام می‌تواند به کاهش آسیب کمک کند.",
+      "actions": [
+        "ارائه‌دهندگان حساب و خدمات مرتبط را از مسیر رسمی مطلع کنید.",
+        "ورودها و تراکنش‌های نامعمول را بررسی کنید.",
+        "مدارک و زمان وقوع را خصوصی ثبت کنید."
+      ],
+      "citations": [
+        {
+          "url": "https://consumer.ftc.gov/articles/what-do-if-you-were-scammed",
+          "publisher": "FTC",
+          "retrieved_at": "2026-12-19T20:55:23Z",
+          "locator": "If your personal information was stolen"
+        }
+      ],
+      "status": "approved",
+      "risk": "prevention",
+      "locale": "fa-IR"
+    },
+    {
+      "id": "emergency-repair",
+      "version": 1,
+      "type": "pattern",
+      "title": "تعمیرات اضطراری با فشار برای پیش‌پرداخت",
+      "summary": "پس از حوادث یا شرایط جوی شدید، پیشنهاد تعمیر فوری با هزینه نامشخص یا درخواست پرداخت کامل می‌تواند مخاطره‌آمیز باشد.",
+      "actions": [
+        "هویت و سابقه پیمانکار را مستقل بررسی کنید.",
+        "پیش‌فاکتور و شرح خدمات کتبی بخواهید.",
+        "قبل از بررسی شرایط کار، کل هزینه را پرداخت نکنید."
+      ],
+      "citations": [
+        {
+          "url": "https://consumer.ftc.gov/articles/how-prepare-weather-emergency-while-avoiding-scams",
+          "publisher": "FTC",
+          "retrieved_at": "2026-12-19T20:55:23Z",
+          "locator": "Weather emergency scams"
+        }
+      ],
+      "status": "approved",
+      "risk": "prevention",
+      "locale": "fa-IR"
+    },
+    {
+      "id": "iran-yalda-aid",
+      "version": 1,
+      "type": "alert",
+      "title": "هشدار ایران: بسته حمایتی جعلی شب یلدا",
+      "summary": "تسنیم در گزارشی درباره پیام‌های جعلی بسته حمایتی ۲۰ میلیون تومانی شب یلدا هشدار داده است. ادعای دریافت کمک نباید باعث اعتماد به لینک ناشناس شود.",
+      "actions": [
+        "خبر حمایت را از مرجع رسمی مربوطه مستقلاً بررسی کنید.",
+        "روی پیوند ناشناس کلیک نکنید و برنامه پیشنهادی را نصب نکنید.",
+        "اگر اطلاعات بانکی داده‌اید، سریع از مسیر رسمی بانک موضوع را پیگیری کنید."
+      ],
+      "citations": [
+        {
+          "url": "https://www.tasnimnews.ir/fa/news/1405/09/15/3766530/بسته-حمایتی-20-میلیون-تومانی-ویژه-شب-یلدا-تله-است-فریب-نخورید",
+          "publisher": "تسنیم، به نقل از پلیس فتا",
+          "retrieved_at": "2026-12-19T20:55:23Z",
+          "locator": "هشدار بسته حمایتی جعلی یلدا"
         }
       ],
       "status": "approved",
