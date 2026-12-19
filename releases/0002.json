@@ -1,0 +1,186 @@
+{
+  "schema_version": 1,
+  "sequence": 2,
+  "published_at": "2026-12-19T00:00:00Z",
+  "policy": "prevention-only-v1",
+  "records": [
+    {
+      "id": "phishing-message",
+      "version": 1,
+      "type": "pattern",
+      "title": "پیامک و ایمیل مشکوک",
+      "summary": "درخواست ناگهانی اطلاعات مالی یا ورود به حساب را بدون بررسی مستقل نپذیرید.",
+      "actions": [
+        "روی پیوند یا پیوست پیام ناشناس کلیک نکنید.",
+        "از نشانی یا برنامه‌ای که قبلاً می‌شناسید وارد حساب شوید.",
+        "درخواست مشکوک را از مسیر مستقل سازمان بررسی کنید."
+      ],
+      "citations": [
+        {
+          "url": "https://consumer.ftc.gov/articles/how-recognize-avoid-phishing-scams",
+          "publisher": "FTC",
+          "retrieved_at": "2026-12-18T00:00:00Z",
+          "locator": "What To Do if You Suspect a Phishing Attack"
+        },
+        {
+          "url": "https://consumer.ftc.gov/articles/how-avoid-scam",
+          "publisher": "FTC",
+          "retrieved_at": "2026-12-18T00:00:00Z",
+          "locator": "How To Avoid a Scam"
+        }
+      ],
+      "status": "approved",
+      "risk": "prevention",
+      "locale": "fa-IR"
+    },
+    {
+      "id": "pressure",
+      "version": 1,
+      "type": "education",
+      "title": "فشار برای تصمیم فوری",
+      "summary": "اگر کسی برای پرداخت یا ارائه اطلاعات شخصی شما را تحت فشار می‌گذارد، مکث کنید.",
+      "actions": [
+        "پاسخ فوری ندهید.",
+        "با فرد مورد اعتماد مشورت کنید.",
+        "هویت درخواست‌کننده را مستقل بررسی کنید."
+      ],
+      "citations": [
+        {
+          "url": "https://consumer.ftc.gov/articles/how-avoid-scam",
+          "publisher": "FTC",
+          "retrieved_at": "2026-12-18T00:00:00Z",
+          "locator": "How To Avoid a Scam"
+        }
+      ],
+      "status": "approved",
+      "risk": "prevention",
+      "locale": "fa-IR"
+    },
+    {
+      "id": "unexpected-call",
+      "version": 1,
+      "type": "alert",
+      "title": "تماس ناخواسته درباره امنیت حساب",
+      "summary": "ادعای وجود مشکل در حساب بانکی را از مسیر رسمی بانک بررسی کنید؛ تماس ورودی به تنهایی سند معتبر نیست.",
+      "actions": [
+        "تماس را خاتمه دهید.",
+        "از شماره پشت کارت یا برنامه رسمی بانک کمک بگیرید.",
+        "رمز و کد تأیید را در اختیار تماس‌گیرنده نگذارید."
+      ],
+      "citations": [
+        {
+          "url": "https://consumer.ftc.gov/consumer-alerts/2026/01/how-handle-unexpected-calls-claim-your-money-risk",
+          "publisher": "FTC",
+          "retrieved_at": "2026-12-18T00:00:00Z",
+          "locator": "Verify the story by contacting the company or bank yourself"
+        }
+      ],
+      "status": "approved",
+      "risk": "prevention",
+      "locale": "fa-IR"
+    },
+    {
+      "id": "paid-scam",
+      "version": 1,
+      "type": "guidance",
+      "title": "اگر پول پرداخت کرده‌اید",
+      "summary": "برای بررسی امکان توقف یا بازگشت تراکنش سریع اقدام کنید؛ بازگشت وجه تضمین‌شده نیست.",
+      "actions": [
+        "با بانک یا ارائه‌دهنده پرداخت از مسیر رسمی تماس بگیرید.",
+        "رسیدها و پیام‌های مربوط به پرداخت را برای خود نگه دارید.",
+        "اطلاعات محرمانه را در سایت‌های ناشناس بارگذاری نکنید."
+      ],
+      "citations": [
+        {
+          "url": "https://consumer.ftc.gov/articles/what-do-if-you-were-scammed",
+          "publisher": "FTC",
+          "retrieved_at": "2026-12-18T00:00:00Z",
+          "locator": "How To Get Your Money Back if You Paid a Scammer"
+        },
+        {
+          "url": "https://consumer.ftc.gov/articles/how-recognize-avoid-phishing-scams",
+          "publisher": "FTC",
+          "retrieved_at": "2026-12-18T00:00:00Z",
+          "locator": "What To Do if You Suspect a Phishing Attack"
+        }
+      ],
+      "status": "approved",
+      "risk": "prevention",
+      "locale": "fa-IR"
+    },
+    {
+      "id": "account-protection",
+      "version": 1,
+      "type": "education",
+      "title": "محافظت از حساب‌ها",
+      "summary": "فعال‌سازی تأیید چندمرحله‌ای و بررسی مستقل پیام‌های ورود، به کاهش خطر سوءاستفاده کمک می‌کند.",
+      "actions": [
+        "تأیید چندمرحله‌ای را فعال کنید.",
+        "برای تغییر تنظیمات مستقیماً از برنامه رسمی استفاده کنید.",
+        "کدهای تأیید را محرمانه نگه دارید."
+      ],
+      "citations": [
+        {
+          "url": "https://consumer.ftc.gov/articles/how-recognize-avoid-phishing-scams",
+          "publisher": "FTC",
+          "retrieved_at": "2026-12-18T00:00:00Z",
+          "locator": "What To Do if You Suspect a Phishing Attack"
+        },
+        {
+          "url": "https://consumer.ftc.gov/consumer-alerts/2026/01/how-handle-unexpected-calls-claim-your-money-risk",
+          "publisher": "FTC",
+          "retrieved_at": "2026-12-18T00:00:00Z",
+          "locator": "Verify the story by contacting the company or bank yourself"
+        }
+      ],
+      "status": "approved",
+      "risk": "prevention",
+      "locale": "fa-IR"
+    },
+    {
+      "id": "research-search-interest-2026",
+      "version": 1,
+      "type": "news",
+      "title": "جست‌وجوهای اینترنتی درباره کلاهبرداری: پژوهش ۱۵ بازار",
+      "summary": "پژوهش منتشرشده در ۸ دسامبر ۲۰۲۶ بر پایه ۴۹۱ کلیدواژه مرتبط و ۶۷۷٬۲۵۰ جست‌وجوی ماهانه تخمینی گزارش می‌کند که فناوری و امور مالی مجموعاً حدود ۴۹ درصد جست‌وجوهای نمونه را تشکیل می‌دهند. این ارقام میزان جست‌وجو هستند، نه تعداد قربانیان یا نرخ وقوع جرم؛ ایران در نمونه حضور ندارد.",
+      "actions": [
+        "آمار جست‌وجو را با آمار رسمی وقوع جرم مقایسه نکنید مگر تفاوت شاخص‌ها روشن باشد.",
+        "برای پیشگیری روی بررسی مستقل درخواست‌ها و پرهیز از تصمیم عجولانه تمرکز کنید."
+      ],
+      "citations": [
+        {
+          "url": "https://surfshark.com/research/chart/scam-searches",
+          "publisher": "Surfshark Research Hub",
+          "retrieved_at": "2026-12-19T00:00:00Z",
+          "locator": "Methodology and sources; Key insights"
+        }
+      ],
+      "status": "approved",
+      "risk": "prevention",
+      "locale": "fa-IR"
+    },
+    {
+      "id": "gas-service-warning-2026-12",
+      "version": 1,
+      "type": "alert",
+      "title": "هشدار: پیام‌های مشکوک درباره قطع گاز",
+      "summary": "گزارش رسانه‌ای ۲۷ آذر ۱۴۰۵ به نقل از رئیس پلیس فتا، درباره پیام‌های جعلی مرتبط با خدمات گاز هشدار داده است. چنین پیام‌هایی را از مسیر مستقل و رسمی شرکت گاز بررسی کنید.",
+      "actions": [
+        "روی لینک پیام غیرمنتظره کلیک نکنید.",
+        "اطلاعات شخصی یا بانکی وارد نکنید.",
+        "با کانال رسمی شرکت گاز یا پلیس فتا ارتباط بگیرید."
+      ],
+      "citations": [
+        {
+          "url": "https://gadgetnews.net/1243766/fata-police-warning-regarding-cyber-fraud-involving-gas-disconnection-text-messages/",
+          "publisher": "گجت نیوز، به نقل از رئیس پلیس فتا",
+          "retrieved_at": "2026-12-19T00:00:00Z",
+          "locator": "گزارش هشدار ۲۷ آذر ۱۴۰۵"
+        }
+      ],
+      "status": "approved",
+      "risk": "prevention",
+      "locale": "fa-IR"
+    }
+  ]
+}
