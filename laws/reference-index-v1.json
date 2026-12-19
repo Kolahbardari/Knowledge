@@ -1,0 +1,13 @@
+{
+ "schema_version":1,
+ "jurisdiction":"IR",
+ "version":1,
+ "reviewed_at":"2026-12-19",
+ "status":"reference_index_pending_official_verification",
+ "records":[
+  {"id":"fraud-general","title":"قانون تشدید مجازات مرتکبین ارتشاء، اختلاس و کلاهبرداری","article":"ماده ۱","topic":"عنوان عمومی کلاهبرداری","summary":"نمایه مرجع مطالعه درباره فریب و تحصیل مال دیگری؛ تطبیق با وضعیت پرونده نیازمند بررسی حقوقی است.","source_url":"https://lawlex.ir/laws/tashdid/1","publisher":"لالکس (منبع ثانویه)","verification":"secondary_reference_only"},
+  {"id":"computer-fraud","title":"قانون جرایم رایانه‌ای / قانون مجازات اسلامی (تعزیرات)","article":"ماده ۱۳ / ماده ۷۴۱","topic":"کلاهبرداری مرتبط با رایانه","summary":"نمایه مقررات تحصیل غیرمجاز منافع مالی از طریق سامانه‌های رایانه‌ای. متن اصلاحی و وضعیت اجرا باید با منبع رسمی تطبیق داده شود.","source_url":"https://lawlex.ir/laws/taazirat/741","publisher":"لالکس (منبع ثانویه)","verification":"secondary_reference_only"},
+  {"id":"ecommerce-fraud","title":"قانون تجارت الکترونیکی","article":"ماده ۶۷","topic":"کلاهبرداری در مبادلات الکترونیکی","summary":"نمایه ماده مرتبط با فریب در بستر مبادلات الکترونیکی؛ بدون تشخیص مصداق یا اعلام مجازات.","source_url":"https://dadrahnama.ir/law/41/madde/67","publisher":"دادرهنما (منبع ثانویه)","verification":"secondary_reference_only"},
+  {"id":"complaint-contents","title":"قانون آیین دادرسی کیفری","article":"ماده ۶۸","topic":"مندرجات شکواییه","summary":"نمایه ماده مربوط به اطلاعات شکایت؛ موضوع، زمان و محل، خسارت و ادله از محورهای مطالعه‌اند. اطلاعات هویتی خود را فقط در مسیر رسمی یا نزد مشاور مورد اعتماد تکمیل کنید.","source_url":"https://lawlex.ir/laws/aeen-keyfari/68","publisher":"لالکس (منبع ثانویه)","verification":"secondary_reference_only"}
+ ]
+}
