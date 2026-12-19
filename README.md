@@ -16,6 +16,12 @@
 
 این اعداد آمار محتوای نسخه ۳ هستند؛ آمار وقوع جرم یا قربانیان نیستند. برای وضعیت زنده به وب‌سایت مراجعه کنید.
 
+## ویجت‌های آماده نصب و نمایه قوانین
+
+**[مرکز ویجت‌ها](https://kolahbardari-engine.tcommerce.workers.dev/widgets)** · [نمایه قوانین](https://kolahbardari-engine.tcommerce.workers.dev/widgets?widget=laws) · [قرارداد نصب](docs/WIDGETS.md)
+
+ویجت دفتر وکالت با ایمیل تماس اختیاری (پیش‌نویس تماس، نه ارسال خودکار پرونده)، بسته کارگاه، هشدار، جست‌وجو و نمایه حقوقی از موتور زنده ارائه می‌شوند. چهار نمایه قانونی از منابع ثانویه وضعیت «نیازمند تطبیق رسمی» دارند.
+
 ## ساختار مخزن
 
 | مسیر | کاربرد |
@@ -28,6 +34,8 @@
 | [sources/registry.yaml](sources/registry.yaml) | رجیستری اولویت منبع و وضعیت اتصال |
 | [docs/DATA_CONTRACT.md](docs/DATA_CONTRACT.md) | قرارداد داده و API |
 | [docs/EDITORIAL_POLICY.md](docs/EDITORIAL_POLICY.md) | سیاست بررسی، تصحیح و انتشار |
+| [laws/](laws/) | نمایه نسخه‌دار منابع حقوقی و وضعیت بررسی |
+| [docs/WIDGETS.md](docs/WIDGETS.md) | قرارداد نصب و حریم خصوصی ویجت |
 | [CONTRIBUTING.md](CONTRIBUTING.md) | راهنمای مشارکت امن |
 | [SECURITY.md](SECURITY.md) | اصول حفاظت از اطلاعات |
 
