@@ -30,6 +30,9 @@ sources:
     verified_rss: https://www.mizanonline.ir/fa/rss/allnews
     sandbox_rss_http_status: 200
     sandbox_relevant_feed_items: 0
+    production_rss_http_status: 200
+    production_relevant_feed_items: 0
+    last_production_check: 2026-12-19T23:27:17.375Z
     visibility: private_candidates_only
     candidate_file: sources/discovered-candidates.json
   - id: tasnim
@@ -42,8 +45,9 @@ sources:
     label: راه پرداخت
     kind: specialist_news
     priority: 2
-    state: sandbox_transport_verified_http_200
+    state: sandbox_and_production_transport_verified_http_200
     last_sandbox_check: 2026-12-19T23:24:20.020Z
+    last_production_check: 2026-12-19T23:27:17.375Z
     frequency: every_6_hours
     candidate_endpoint: https://way2pay.ir/feed/
     endpoint_evidence: https://feeder.co/discover/5463ed0a19/way2pay-ir
@@ -64,8 +68,9 @@ sources:
   - id: govuk-scam-watch
     label: GOV.UK Search API
     kind: primary_official
-    state: sandbox_transport_verified_http_200
+    state: sandbox_and_production_transport_verified_http_200
     last_sandbox_check: 2026-12-19T23:24:20.020Z
+    last_production_check: 2026-12-19T23:27:17.375Z
     frequency: every_6_hours
   - id: surfshark-research
     label: Surfshark research
