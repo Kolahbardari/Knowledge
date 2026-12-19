@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "publication_authority": false,
+  "scope": "source_discovery_only",
+  "candidates": [
+    {
+      "source_id": "iran-judiciary-mizan",
+      "title": "برای مشاهده ابلاغیه قضایی از لینک پیامک استفاده نکنید",
+      "url": "https://www.mizanonline.ir/fa/news/4932815/%D8%A8%D8%B1%D8%A7%DB%8C-%D9%85%D8%B4%D8%A7%D9%87%D8%AF%D9%87-%D8%A7%D8%A8%D9%84%D8%A7%D8%BA%DB%8C%D9%87-%D9%82%D8%B6%D8%A7%DB%8C%DB%8C-%D8%A7%D8%B2-%D9%84%DB%8C%D9%86%DA%A9-%D9%BE%DB%8C%D8%A7%D9%85%DA%A9-%D8%A7%D8%B3%D8%AA%D9%81%D8%A7%D8%AF%D9%87-%D9%86%DA%A9%D9%86%DB%8C%D8%AF-%DA%A9%D9%84%D8%A7%D9%87%D8%A8%D8%B1%D8%AF%D8%A7%D8%B1%D8%A7%D9%86-%D8%A8%D8%A7-%D8%B9%D9%86%D9%88%D8%A7%D9%86-%D8%A7%D8%A8%D9%84%D8%A7%D8%BA%DB%8C%D9%87-%D9%88-%DB%8C%D8%A7%D8%B1%D8%A7%D9%86%D9%87-%D8%A7%D8%B7%D9%84%D8%A7%D8%B9%D8%A7%D8%AA-%D8%A8%D8%A7%D9%86%DA%A9%DB%8C-%D8%B1%D8%A7-%D8%B3%D8%B1%D9%82%D8%AA-%D9%85%DB%8C-%DA%A9%D9%86%D9%86%D8%AF",
+      "discovery_method": "firecrawl_search",
+      "discovered_on": "2026-12-19",
+      "state": "candidate_needs_full_source_retrieval_and_review"
+    },
+    {
+      "source_id": "iran-judiciary-mizan",
+      "title": "کلاهبرداری از طریق پیامک به‌روزرسانی اپلیکیشن‌ها و روش‌های ...",
+      "url": "https://www.mizanonline.ir/fa/news/4812262/%DA%A9%D9%84%D8%A7%D9%87%D8%A8%D8%B1%D8%AF%D8%A7%D8%B1%DB%8C-%D8%A7%D8%B2-%D8%B7%D8%B1%DB%8C%D9%82-%D9%BE%DB%8C%D8%A7%D9%85%DA%A9-%D8%A8%D9%87%E2%80%8C%D8%B1%D9%88%D8%B2%D8%B1%D8%B3%D8%A7%D9%86%DB%8C-%D8%A7%D9%BE%D9%84%DB%8C%DA%A9%DB%8C%D8%B4%D9%86%E2%80%8C%D9%87%D8%A7-%D9%88-%D8%B1%D9%88%D8%B4%E2%80%8C%D9%87%D8%A7%DB%8C-%D9%BE%DB%8C%D8%B4%DA%AF%DB%8C%D8%B1%DB%8C-%D8%A7%D8%B2-%D8%A2%D9%86",
+      "discovery_method": "firecrawl_search",
+      "discovered_on": "2026-12-19",
+      "state": "candidate_needs_full_source_retrieval_and_review"
+    },
+    {
+      "source_id": "iran-judiciary-mizan",
+      "title": "کلاهبرداری سایبری در فضای مجازی و راهکار‌های پیشگیری از آن",
+      "url": "https://www.mizanonline.ir/fa/news/4811992/%DA%A9%D9%84%D8%A7%D9%87%D8%A8%D8%B1%D8%AF%D8%A7%D8%B1%DB%8C-%D8%B3%D8%A7%DB%8C%D8%A8%D8%B1%DB%8C-%D8%AF%D8%B1-%D9%81%D8%B6%D8%A7%DB%8C-%D9%85%D8%AC%D8%A7%D8%B2%DB%8C-%D9%88-%D8%B1%D8%A7%D9%87%DA%A9%D8%A7%D8%B1%E2%80%8C%D9%87%D8%A7%DB%8C-%D9%BE%DB%8C%D8%B4%DA%AF%DB%8C%D8%B1%DB%8C-%D8%A7%D8%B2-%D8%A2%D9%86-%D9%81%DB%8C%D8%B4%DB%8C%D9%86%DA%AF-%D8%A7%D8%AC%D8%A7%D8%B1%D9%87-%D8%AD%D8%B3%D8%A7%D8%A8-%D8%A8%D8%A7%D9%86%DA%A9%DB%8C-%D9%88-%D8%A7%D9%BE%D9%84%DB%8C%DA%A9%DB%8C%D8%B4%D9%86%E2%80%8C%D9%87%D8%A7%DB%8C-%D8%AC%D8%B9%D9%84%DB%8C",
+      "discovery_method": "firecrawl_search",
+      "discovered_on": "2026-12-19",
+      "state": "candidate_needs_full_source_retrieval_and_review"
+    }
+  ]
+}

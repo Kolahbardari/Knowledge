@@ -8,6 +8,8 @@ policy:
   preferred_transports: [official_api, rss, approved_web_fetch]
   discovery_provider_policy: provider_independent
   external_search_candidates: [perplexity_api, crawl4ai, firecrawl]
+  firecrawl_on_demand_discovery: verified_search_only
+  firecrawl_autonomous_active: false
   no_credentials_in_repository: true
 sources:
   - id: iran-police-fata
@@ -20,6 +22,12 @@ sources:
     kind: primary_official
     priority: 1
     state: candidate_needs_verified_endpoint
+  - id: iran-judiciary-mizan
+    label: خبرگزاری میزان
+    kind: official_sector_news_candidate
+    priority: 1
+    state: search_discovery_3_candidates_pending_full_review
+    candidate_file: sources/discovered-candidates.json
   - id: tasnim
     label: خبرگزاری تسنیم
     kind: secondary_news
