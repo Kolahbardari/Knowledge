@@ -1,0 +1,56 @@
+schema_version: 1
+policy:
+  auto_publish: false
+  default: deny
+  candidate_requires: [exact_url, publisher, source_type, retrieval_check, terms_check, claim_review]
+  direct_official_priority: true
+  raw_signals_public: false
+  preferred_transports: [official_api, rss, approved_web_fetch]
+  discovery_provider_policy: provider_independent
+  external_search_candidates: [perplexity_api, crawl4ai, firecrawl]
+  no_credentials_in_repository: true
+sources:
+  - id: iran-police-fata
+    label: پلیس فتا
+    kind: primary_official
+    priority: 1
+    state: candidate_needs_verified_endpoint
+  - id: iran-judiciary
+    label: قوه قضائیه
+    kind: primary_official
+    priority: 1
+    state: candidate_needs_verified_endpoint
+  - id: tasnim
+    label: خبرگزاری تسنیم
+    kind: secondary_news
+    priority: 2
+    state: cited_exact_urls_in_release_3
+    discovery: pending_transport_review
+  - id: way2pay
+    label: راه پرداخت
+    kind: specialist_news
+    priority: 2
+    state: candidate_needs_verified_endpoint
+  - id: eghtesadonline
+    label: اقتصادآنلاین
+    kind: secondary_news
+    priority: 2
+    state: candidate_needs_verified_endpoint
+  - id: ftc
+    label: Federal Trade Commission
+    kind: primary_official
+    state: cited_exact_urls_in_release_3
+  - id: ncsc-news
+    label: UK NCSC
+    kind: primary_official
+    state: transport_unavailable_in_sandbox
+  - id: govuk-scam-watch
+    label: GOV.UK Search API
+    kind: primary_official
+    state: scheduled_transport_unavailable_at_last_check
+    last_check: 2026-12-19T20:18:27Z
+    frequency: every_6_hours
+  - id: surfshark-research
+    label: Surfshark research
+    kind: research
+    state: cited_exact_url_in_release_3
