@@ -3,7 +3,7 @@ namespace: kolahbardari
 visibility: public
 status: released
 current_release: releases/current.json
-sequence: 5
+sequence: 6
 publication_policy: deny_by_default
 citation_required: true
 private_data_allowed: false

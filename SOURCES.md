@@ -1,4 +1,4 @@
-# فهرست منابع استنادشده — نسخه ۵
+# فهرست منابع استنادشده — نسخه ۶
 
 این فهرست از نسخه جاری ساخته شده است. منابع خارجی در زمینه کشور اصلی خود تفسیر می‌شوند؛ گزارش رسانه از هشدار رسمی با منبع مستقیم یکسان نیست. تاریخ بازیابی با تاریخ وقوع حادثه متفاوت است.
 
@@ -39,6 +39,7 @@
 | [تسنیم، به نقل از مسئول قضایی](https://www.tasnimnews.ir/fa/news/1405/05/19/3667406/افزایش-کلاهبرداری-سایبری-در-فارس-هشدار-درباره-اجاره-حساب-بانکی/amp) | `iran-account-rental` | 2026-12-19 |
 | [FTC](https://consumer.ftc.gov/consumer-alerts/2021/12/avoiding-money-mule-scam) | `iran-account-rental` | 2026-12-19 |
 | [آی‌تی‌رسان، به نقل از پلیس فتا](https://itresan.com/491571/fata-police-warning-fake-bank-update-messages/) | `iran-bank-update` | 2026-12-19 |
+| [خبرگزاری میزان، به نقل از پلیس فتا](https://www.mizanonline.ir/fa/news/4812262/%DA%A9%D9%84%D8%A7%D9%87%D8%A8%D8%B1%D8%AF%D8%A7%D8%B1%DB%8C-%D8%A7%D8%B2-%D8%B7%D8%B1%DB%8C%D9%82-%D9%BE%DB%8C%D8%A7%D9%85%DA%A9-%D8%A8%D9%87%E2%80%8C%D8%B1%D9%88%D8%B2%D8%B1%D8%B3%D8%A7%D9%86%DB%8C-%D8%A7%D9%BE%D9%84%DB%8C%DA%A9%DB%8C%D8%B4%D9%86%E2%80%8C%D9%87%D8%A7-%D9%88-%D8%B1%D9%88%D8%B4%E2%80%8C%D9%87%D8%A7%DB%8C-%D9%BE%DB%8C%D8%B4%DA%AF%DB%8C%D8%B1%DB%8C-%D8%A7%D8%B2-%D8%A2%D9%86) | `iran-bank-update` | 2026-12-20 |
 | [صبح ساحل، به نقل از پلیس](https://sobhesahelnews.ir/news/167551/هشدار-درباره-ترفند-تازه-کلاهبرداران-با-جعل-نام-نشان) | `iran-fake-fata-endorsement` | 2026-12-19 |
 | [FTC](https://consumer.ftc.gov/consumer-alerts/2026/03/looking-debt-relief-heres-how-avoid-scam) | `debt-relief` | 2026-12-19 |
 | [FTC](https://consumer.ftc.gov/consumer-alerts/2026/04/could-mortgage-relief-offer-be-scam) | `mortgage-relief` | 2026-12-19 |
